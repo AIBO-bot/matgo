@@ -14,20 +14,21 @@
   <div id="langs" role="group" aria-label="언어 / Bahasa"><button data-l="ko">한국어</button><button data-l="id">Indonesia</button></div>
   <div id="fan" aria-hidden="true"></div>
   <header><h1 data-t="title"></h1><p data-t="sub"></p></header>
-  <h2 data-t="pickfoe"></h2><div id="foes"></div>
+  <div id="count" class="seg"><button data-n="2" data-t="c2"></button><button data-n="3" data-t="c3"></button></div>
+  <h2 id="pickh"></h2><div id="foes" class="trio"></div><p id="rec3" hidden></p><button class="pill" id="start3" data-t="start" hidden></button>
   <button class="pill" id="duo"><span data-t="duo"></span><small data-t="duod"></small></button>
   <footer><button class="pill alt" id="resume" data-t="resume" hidden></button><div class="row"><button class="pill alt" data-open="rules" data-t="rulesl"></button><button class="pill alt" id="install" data-t="install"></button></div></footer>
  </div></section>
  <section id="lobby" class="pad" hidden><div>
   <h2 data-t="duo"></h2><p id="lmsg" role="status"></p><p id="lerr" role="alert"></p>
   <div id="l1" class="g" hidden><button class="pill" id="rnew" data-t="l_new"></button><hr><div><label for="rcode" data-t="l_code"></label><input id="rcode" autocomplete="off" autocapitalize="none" spellcheck="false" placeholder="abcde-fgh23"></div><button class="pill alt" id="rjoin" data-t="l_join"></button></div>
-  <div id="l2" class="g" hidden><div><label for="nm" data-t="l_name"></label><input id="nm" maxlength="8" autocomplete="off"></div><button class="pill" id="sit" data-t="l_sit"></button></div>
-  <div id="l3" class="g" hidden><div id="seats"></div><p id="code"></p><button class="pill" id="invite" data-t="l_invite"></button></div>
+  <div id="l2" class="g" hidden><div id="lcount"><p data-t="l_n"></p><div class="seg"><button data-n="2" data-t="l_n2"></button><button data-n="3" data-t="l_n3"></button></div></div><div><label for="nm" data-t="l_name"></label><input id="nm" maxlength="8" autocomplete="off"></div><button class="pill" id="sit" data-t="l_sit"></button></div>
+  <div id="l3" class="g" hidden><div id="seats"></div><p id="code"></p><button class="pill" id="invite" data-t="l_invite"></button><div id="lbots"><p data-t="l_bot"></p><div id="bots" class="trio"></div></div></div>
   <div id="l4" class="g" hidden></div>
   <button class="pill alt" id="clear" data-t="l_clear" hidden></button><button class="pill alt" id="other" data-t="l_other" hidden></button><button class="pill alt" id="lback" data-t="home"></button>
  </div></section>
  <section id="play" hidden><div id="in">
-  <div id="cloth"></div><button class="strip" id="s1"></button><button class="strip" id="s0"></button>
+  <div id="cloth"></div><button class="strip" id="s1"></button><button class="strip" id="s2"></button><button class="strip" id="s0"></button>
   <div id="bar"><div class="f" id="oface"></div><div id="who"></div><button data-open="rules" data-t="rules"></button><button data-open="menu" data-t="menu"></button></div>
   <div id="msg" role="status"></div><div id="mest"></div><div id="dn"></div>
   <div id="cards"></div><button class="pill" id="flip" data-t="flipbtn" hidden></button>
