@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8">
+<title>맞고 Matgo</title>
+<meta name="description" content="인도네시아 그림 화투로 치는 맞고. Kartu Matgo bergambar Indonesia.">
+<meta name="robots" content="noindex"><meta name="theme-color" content="#cc1f2d">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="맞고">
+<link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="icon-180.png">
+<meta property="og:title" content="맞고 Matgo"><meta property="og:description" content="맞고 한 판 하자! Main Matgo, yuk!"><meta property="og:image" content="https://aibo-bot.github.io/matgo/icon-512.png">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Do+Hyeon&family=Noto+Sans+KR:wght@400;500;700&display=swap">
+<style>/*CSS*/</style></head><body>
+<div id="app">
+ <section id="home" class="pad"><div>
+  <div id="langs" role="group" aria-label="언어 / Bahasa"><button data-l="ko">한국어</button><button data-l="id">Indonesia</button></div>
+  <div id="fan" aria-hidden="true"></div>
+  <header><h1 data-t="title"></h1><p data-t="sub"></p></header>
+  <h2 data-t="pickfoe"></h2><div id="foes"></div>
+  <button class="pill" id="duo"><span data-t="duo"></span><small data-t="duod"></small></button>
+  <footer><button class="pill alt" id="resume" data-t="resume" hidden></button><div class="row"><button class="pill alt" data-open="rules" data-t="rulesl"></button><button class="pill alt" id="install" data-t="install"></button></div></footer>
+ </div></section>
+ <section id="lobby" class="pad" hidden><div>
+  <h2 data-t="duo"></h2><p id="lmsg" role="status"></p><p id="lerr" role="alert"></p>
+  <div id="l1" class="g" hidden><button class="pill" id="rnew" data-t="l_new"></button><hr><div><label for="rcode" data-t="l_code"></label><input id="rcode" autocomplete="off" autocapitalize="none" spellcheck="false" placeholder="abcde-fgh23"></div><button class="pill alt" id="rjoin" data-t="l_join"></button></div>
+  <div id="l2" class="g" hidden><div><label for="nm" data-t="l_name"></label><input id="nm" maxlength="8" autocomplete="off"></div><button class="pill" id="sit" data-t="l_sit"></button></div>
+  <div id="l3" class="g" hidden><div id="seats"></div><p id="code"></p><button class="pill" id="invite" data-t="l_invite"></button></div>
+  <div id="l4" class="g" hidden></div>
+  <button class="pill alt" id="clear" data-t="l_clear" hidden></button><button class="pill alt" id="other" data-t="l_other" hidden></button><button class="pill alt" id="lback" data-t="home"></button>
+ </div></section>
+ <section id="play" hidden><div id="in">
+  <div id="cloth"></div><button class="strip" id="s1"></button><button class="strip" id="s0"></button>
+  <div id="bar"><div class="f" id="oface"></div><div id="who"></div><button data-open="rules" data-t="rules"></button><button data-open="menu" data-t="menu"></button></div>
+  <div id="msg" role="status"></div><div id="mest"></div><div id="dn"></div>
+  <div id="cards"></div><button class="pill" id="flip" data-t="flipbtn" hidden></button>
+  <div id="ban" aria-live="polite"></div></div><div id="sheet" hidden></div>
+ </section>
+ <div id="net" role="status" data-t="offline" hidden></div>
+</div>
+<dialog id="rules"></dialog>
+<dialog id="menu"><h2 data-t="menu"></h2><button class="pill alt" id="mlang" data-t="lang"></button><button class="pill alt" id="snd"></button><button class="pill alt" id="quit" data-t="quit"></button><button class="pill" data-close data-t="close"></button></dialog>
+<dialog id="info"></dialog><dialog id="over"></dialog>
+<script>/*ENGINE*/</script><script>/*I18N*/</script><script>/*ART*/</script>
+<script src="mqtt.min.js"></script><script src="net.js"></script>
+<script>/*APP*/</script></body></html>

@@ -1,0 +1,4 @@
+global.E=require('../src/engine.js');const A=require('../src/art.js');const{chromium}=require('/opt/node22/lib/node_modules/playwright');
+(async()=>{const b=await chromium.launch(),p=await b.newPage({viewport:{width:512,height:512}});
+await p.setContent(`<body style="margin:0;background:#cc1f2d;width:512px;height:512px;position:relative;overflow:hidden">${[[8,-17,-92],[0,17,92],[28,0,0]].map(([i,r,x])=>`<div style="position:absolute;left:${256-100+x}px;top:96px;width:200px;transform:rotate(${r}deg);filter:drop-shadow(0 6px 8px #0007)">${A.card(i)}</div>`).join('')}</body>`);
+const s=await p.screenshot();for(const n of[512,192,180]){await p.setViewportSize({width:n,height:n});await p.setContent(`<body style="margin:0"><img style="display:block;width:${n}px" src="data:image/png;base64,${s.toString('base64')}">`);await p.waitForTimeout(100);await p.screenshot({path:__dirname+`/../site/icon-${n}.png`})}await b.close()})()
